@@ -12,3 +12,7 @@
 /internal/conptypair/amd64/
 /internal/conptypair/arm64/
 /.amp/portals/*
+
+# Local private configuration (API keys). Never committed.
+/.env.local
+/.env.*.local
